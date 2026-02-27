@@ -8,7 +8,7 @@ from crewai import Crew, Process
 from agents import financial_analyst
 from task import analyze_financial_document
 
-app = FastAPI(title="Financial Document Analyzer")
+app = FastAPI(title="Financial Document Analyzer - Himanshu")
 
 # =========================
 # Crew Runner
